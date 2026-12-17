@@ -1,10 +1,10 @@
 const king = {name: 'Mufasa', age: 55, address: 'Panda Lands'};
 
-// keys
-const keys = Object.keys(king);
-console.log(keys);
+// entries
+const entries = Object.entries(king);
+console.log(entries);
 
-// values
-const values = Object.values(king);
-console.log(values);
+// delete
+delete king.address;
+console.log(king);
 
